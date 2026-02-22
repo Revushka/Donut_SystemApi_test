@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="../build/DonutSystemsApi_test.props" />
-</Project>

@@ -1,0 +1,18 @@
+# Секрети та налаштування (найважливіше!)
+appsettings.json
+tokens.json
+users.json
+collections.json
+
+# Папки компіляції (сміття, яке не потрібне на GitHub)
+bin/
+obj/
+
+# Налаштування середовища розробки
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Логи
+*.log

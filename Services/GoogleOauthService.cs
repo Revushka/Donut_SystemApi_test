@@ -11,14 +11,15 @@ using DonutSystemsApi_test.Helper;
 using Google.Apis.YouTube.v3;
 using Microsoft.AspNetCore.Routing.Tree;
 using Google.Apis.YouTubeAnalytics.v2;
+using Microsoft.AspNetCore.Authentication;
 
 namespace DonutSystemsApi_test.Services
 {
     public partial class GoogleOauthService
     {
-
         private const string ClientID = "1060603001128-sivtauvvsuuoqstpa6ju5kahgdtvildv.apps.googleusercontent.com";
         private const string ClientSecret = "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";
+
         private const string TokenServerEndpoint = "https://oauth2.googleapis.com/token";
         private const string oAuthServerEndpoint = "https://accounts.google.com/o/oauth2/v2/auth";
 
