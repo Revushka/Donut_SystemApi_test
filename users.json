@@ -1,0 +1,47 @@
+[
+  {
+    "User": {
+      "Id": "45d59fa1-9d56-4490-ba5b-ea6f56aedbaf",
+      "userName": "Maks-test-channel",
+      "subCount": 1,
+      "profileImage": "https://yt3.ggpht.com/ytc/AIdro_kAvXwKhF9W-758960a9XjLrXxvSdrZkX4XZl0vZ0CotMcCwuJe0HKveyMX8NMWQ9UFfw=s88-c-k-c0x00ffffff-no-rj"
+    },
+    "Token": null
+  },
+  {
+    "User": {
+      "Id": "19f9ad30-1858-4636-b3e5-779483f91edf",
+      "userName": "Maks-test-channel",
+      "subCount": 1,
+      "profileImage": "https://yt3.ggpht.com/ytc/AIdro_kAvXwKhF9W-758960a9XjLrXxvSdrZkX4XZl0vZ0CotMcCwuJe0HKveyMX8NMWQ9UFfw=s88-c-k-c0x00ffffff-no-rj"
+    },
+    "Token": null
+  },
+  {
+    "User": {
+      "Id": "456b1972-9981-47d8-9358-df5c12eb9a1d",
+      "userName": null,
+      "subCount": 0,
+      "profileImage": null
+    },
+    "Token": null
+  },
+  {
+    "User": {
+      "Id": "ef2663f0-386b-44a1-b65b-631ec5675bc4",
+      "userName": null,
+      "subCount": 0,
+      "profileImage": null
+    },
+    "Token": null
+  },
+  {
+    "User": {
+      "Id": "UCl_PN16nhCLp7O77AnVPtkw",
+      "userName": "Maks-test-channel",
+      "subCount": 1,
+      "profileImage": "https://yt3.ggpht.com/ytc/AIdro_kAvXwKhF9W-758960a9XjLrXxvSdrZkX4XZl0vZ0CotMcCwuJe0HKveyMX8NMWQ9UFfw=s88-c-k-c0x00ffffff-no-rj"
+    },
+    "Token": null
+  }
+]
